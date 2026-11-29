@@ -114,11 +114,7 @@ const lucas = {
 ## 📊 Em números
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=LucasrsRodrigues&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=00000000&title_color=2CD483&icon_color=2CD483&text_color=8b949e&locale=pt-br" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasrsRodrigues&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=2CD483&text_color=8b949e&locale=pt-br" alt="Linguagens">
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=LucasrsRodrigues&hide_border=true&background=00000000&ring=2CD483&fire=2CD483&currStreakLabel=2CD483&sideLabels=8b949e&dates=8b949e&stroke=30363d&locale=pt_BR" alt="Streak">
+  <img src="https://streak-stats.demolab.com?user=LucasrsRodrigues&hide_border=true&background=00000000&ring=2CD483&fire=2CD483&currStreakLabel=2CD483&sideLabels=8b949e&sideNums=8b949e&currStreakNum=2CD483&dates=8b949e&stroke=30363d&locale=pt_BR" alt="Streak">
 </p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LucasrsRodrigues/LucasrsRodrigues/output/snake-dark.svg">
