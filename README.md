@@ -114,7 +114,7 @@ const lucas = {
 ## 📊 Em números
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=LucasrsRodrigues&hide_border=true&background=00000000&ring=2CD483&fire=2CD483&currStreakLabel=2CD483&sideLabels=8b949e&sideNums=8b949e&currStreakNum=2CD483&dates=8b949e&stroke=30363d&locale=pt_BR" alt="Streak">
+  <img src="https://streak-stats.demolab.com?user=LucasrsRodrigues&hide_border=true&background=00000000&ring=2CD483&fire=2CD483&currStreakLabel=2CD483&sideLabels=8b949e&sideNums=8b949e&currStreakNum=2CD483&dates=8b949e&stroke=30363d&locale=pt_BR&v=2" alt="Streak">
 </p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LucasrsRodrigues/LucasrsRodrigues/output/snake-dark.svg">
